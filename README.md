@@ -14,7 +14,7 @@ I bought my first watch at 11, from a mall. Years later I found plenty of great 
 
 - **Watches by story:** Browse by heritage theme, brand or founder, not just by spec sheet
 - **Prices and stock:** What it costs, whether you can buy it today, and a link straight to the maker's own store
-- **The Journal:** <!--stories-->76<!--/stories--> stories so far, from buying guides to brand profiles
+- **The Journal:** <!--stories-->75<!--/stories--> stories so far, from buying guides to brand profiles
 
 It's free. No affiliate income, and no brand pays to be listed. We're clocking 5k MAU as of Jan '27.
 
